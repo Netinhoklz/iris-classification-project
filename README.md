@@ -102,7 +102,7 @@ Para a seleção do modelo pegamos o que deu maior scores de validação cruzada
 | Modelo                          | Acurácia Conj. Test| Media Score GridSearchCV |
 | ------------------------------- | -------- | -------- |
 | **Linear Discriminant Analysis**  | **100%** | **96,41%** |
-| Naive Bayes                     | 95%   | 0.9559   |
+| Naive Bayes                     | 95%   | 95,59%   |
 
 
 Com base nesses resultados promissores, o modelo **Linear Discriminant Analysis (LDA)** foi escolhido para uma otimização mais aprofundada com `GridSearchCV`. Após o ajuste de hiperparâmetros, o modelo final alcançou uma **performance perfeita no conjunto de teste**, com **100% de acurácia, precisão e recall** para todas as classes, como pode ser visto na matriz de confusão.
